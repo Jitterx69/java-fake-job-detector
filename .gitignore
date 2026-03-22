@@ -1,0 +1,12 @@
+# Java build artifacts
+target/
+*.class
+
+# IDE specific
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Log files
+*.log
